@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  douyin-monitor:
+    build: .
+    container_name: douyin-monitor-app
+    restart: always
+    ports:
+      - "8000:8000"  # [宿主机端口]:[容器内端口]
+    volumes:
+      - ./data:/app/data  # 把服务器本地的 data 文件夹映射到容器里
+    environment:
+      - TZ=Asia/Shanghai
