@@ -1,0 +1,16 @@
+# Python 编译文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 本地持久化数据（极其重要，不要把你的配置和测试数据传上去）
+data/app_state.json
+
+# 系统文件
+.DS_Store

@@ -1,0 +1,25 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="aiofiles" />
+          <option value="aiosqlite" />
+          <option value="emoji" />
+          <option value="fastapi" />
+          <option value="gmssl" />
+          <option value="httpx" />
+          <option value="lxml" />
+          <option value="openpyxl" />
+          <option value="pydantic" />
+          <option value="pyperclip" />
+          <option value="qrcode" />
+          <option value="rich" />
+          <option value="rookiepy" />
+          <option value="uvicorn" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
